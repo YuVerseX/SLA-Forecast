@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Data files (large, download separately)
+*.nc
+*.npy
+
+# Model weights (train locally)
+*.pth
+
+# Output files
+*.png
+!docs/*.png
+output_plots/
+daily_predictions/
+evaluation/
+SLA_*.nc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tools
+.ace-tool/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
